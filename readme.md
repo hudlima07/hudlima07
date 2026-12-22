@@ -41,6 +41,13 @@ Desenvolvedor Java em início de carreira, estudante de Análise e Desenvolvimen
 - [api-java-senai](https://github.com/hudlima07/api-java-senai) — projeto de API desenvolvido durante a formação em Java no SENAI.
 - [primeiro-versinamento-java](https://github.com/hudlima07/primeiro-versinamento-java) — primeiros estudos de Java e versionamento com Git.
 
+## Estatísticas
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hudlima07&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f97316&icon_color=14b8a6&text_color=e6edf3&ring_color=f97316" alt="Estatísticas do GitHub de Hudson Lima" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hudlima07&layout=compact&hide_border=true&bg_color=0d1117&title_color=f97316&text_color=e6edf3" alt="Linguagens mais usadas" />
+</p>
+
 ## Contribuições
 
 <p align="center">
@@ -50,3 +57,5 @@ Desenvolvedor Java em início de carreira, estudante de Análise e Desenvolvimen
     <img alt="Animação da cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/hudlima07/hudlima07/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
+
+<p align="center"><sub>Contribuições dos últimos 12 meses — a tabela oficial do GitHub, logo abaixo no perfil, mostra os meses e os dias.</sub></p>
