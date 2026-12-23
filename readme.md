@@ -8,11 +8,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=F97316&center=true&vCenter=true&width=520&lines=Desenvolvedor+Java;Estudante+de+ADS;Spring+e+APIs;Em+busca+da+primeira+oportunidade" alt="Desenvolvedor Java, estudante de ADS" />
 </p>
 
-## Sobre mim
+## Sobre mim / Formação
 
-Desenvolvedor Java em início de carreira, estudante de Análise e Desenvolvimento de Sistemas e focado em construir uma base sólida em desenvolvimento de software.
+Desenvolvedor Java em início de carreira, cursando ensino superior em Análise e Desenvolvimento de Sistemas (ADS) na Cruzeiro do Sul Virtual e focado em construir uma base sólida em desenvolvimento de software.
 
-- Estudante de Análise e Desenvolvimento de Sistemas — Cruzeiro do Sul Virtual
+- Ensino superior em Análise e Desenvolvimento de Sistemas (ADS) — Cruzeiro do Sul Virtual (em andamento)
 - Formação em Desenvolvedor Java pelo SENAI, com 200 horas
 - Interesse em desenvolvimento back-end, APIs e aplicações web
 - Em busca da minha primeira oportunidade como desenvolvedor júnior
