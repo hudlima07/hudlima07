@@ -38,6 +38,8 @@ Desenvolvedor Java em início de carreira, cursando ensino superior em Análise 
 
 ## Projetos
 
+- [OdontoAgenda](https://github.com/hudlima07/odonto-agenda) — sistema de gestão para clínicas odontológicas com Spring Boot, React e controle de acesso por perfil (adm, recepção e dentista)
+
 - [api-java-senai](https://github.com/hudlima07/api-java-senai) — projeto de API desenvolvido durante a formação em Java no SENAI.
 - [primeiro-versinamento-java](https://github.com/hudlima07/primeiro-versinamento-java) — primeiros estudos de Java e versionamento com Git.
 
