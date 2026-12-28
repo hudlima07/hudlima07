@@ -46,8 +46,8 @@ Desenvolvedor Java em início de carreira, cursando ensino superior em Análise 
 ## Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hudlima07&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f97316&icon_color=14b8a6&text_color=e6edf3&ring_color=f97316" alt="Estatísticas do GitHub de Hudson Lima" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hudlima07&layout=compact&hide_border=true&bg_color=0d1117&title_color=f97316&text_color=e6edf3" alt="Linguagens mais usadas" />
+  <img height="165" src="https://streak-stats.demolab.com?user=hudlima07&theme=dark&hide_border=true&background=0D1117&ring=F97316&fire=F97316&currStreakLabel=F97316" alt="Estatísticas do GitHub de hudlima07" />
+<img height="165" src="https://github-readme-activity-graph.vercel.app/graph?username=hudlima07&bg_color=0d1117&color=e6edf3&title_color=f97316&line=f97316&point=14b8a6&area_color=f97316&area=true&hide_border=true" alt="Gráfico de contribuições de hudlima07" />
 </p>
 
 ## Contribuições
