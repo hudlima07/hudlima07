@@ -42,7 +42,7 @@ Desenvolvedor Java em início de carreira, cursando ensino superior em Análise 
 
 - [GlosaZero](https://github.com/hudlima07/glosazero) — painel de faturamento médico com importação de CSV, dashboard animado, filtro por convênio, alertas de prazo de recurso e relatórios em Excel e PDF. Feito com Spring Boot e React.
 - [Pokédex](https://github.com/hudlima07/pokedex) — aplicação em Spring Boot consumindo a PokéAPI, com front em React. Tem lista paginada, filtro por tipo, favoritos e tela de detalhe com os stats.
-- [Portfólio](https://hudlima07.github.io/portfolio/) — Portfólio pessoal com dark mode, PT/EN, assistente e colorimetria Fibonacci — HTML, CSS e JavaScript. Código: github.com/hudlima07/portfolio
+- [Portfólio](https://hudlima07.github.io/portfolio/) — Portfólio pessoal com assistente — HTML, CSS e JavaScript. Código: github.com/hudlima07/portfolio
 - [api-java-senai](https://github.com/hudlima07/api-java-senai) — projeto de API desenvolvido durante a formação em Java no SENAI.
 - [primeiro-versinamento-java](https://github.com/hudlima07/primeiro-versinamento-java) — primeiros estudos de Java e versionamento com Git.
 
